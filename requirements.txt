@@ -1,0 +1,6 @@
+opencv-python==5.1.0.95
+numpy==2.5.5
+
+# Dev tools
+pytest==9.2.0
+ruff==0.17.7
